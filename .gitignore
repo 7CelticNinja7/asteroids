@@ -1,0 +1,33 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+game_state.jsonl
+game_events.jsonl
+
+# Virtual environments
+.venv
+.claude.json
+.bootdev.yaml
+.bashrc
+.bash_logout
+.bash_history
+.profile
+.motd_shown
+.gitconfig
+.python-version
+.cache/
+.claude/
+.config/
+.landscape/
+.local/
+.zed_server/
+Downloads/webi/
+go/
+pygame-learning/README.md
+pygame-learning/uv.lock
+pygame-learning/pyproject.toml
+snap/lsd/

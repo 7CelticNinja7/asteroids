@@ -1,0 +1,22 @@
+{
+    // "edit_predictions": {
+    //     "provider": "none"
+    // },
+    // "disable_ai": true,
+    "show_edit_predictions": false,
+
+    "languages": {
+        "Python": {
+            "language_servers": ["pyright"]
+        }
+    },
+    "lsp": {
+        "pyright": {
+            "settings": {
+                "python": {
+                    "pythonPath": ".venv/bin/python"
+                }
+            }
+        }
+    }
+}

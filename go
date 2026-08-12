@@ -1,0 +1,1 @@
+/home/philip/.local/opt/go-bin-v1.26.5
